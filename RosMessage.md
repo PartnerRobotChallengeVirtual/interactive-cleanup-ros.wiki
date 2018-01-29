@@ -16,8 +16,8 @@ string detail
 
 |No | Topic Name                               | Direction  | Message Type             | Description |
 |:-:| ---------------------------------------- |:----------:| ------------------------ | ------------|
-| 1 | /interactive_clanup/<br>message/to_robot     | SIGVerse-> | interactive_cleanup/<br>InteractiveCleanupMsg | Event message from <br>Robot to Avatar |
-| 2 | /interactive_clanup/<br>message/to_moderator | ROS->      | interactive_cleanup/<br>InteractiveCleanupMsg | Event message from <br>Avatar to Robot |
+| 1 | /interactive_clanup/<br>message/to_robot     | SIGVerse-> | interactive_cleanup/<br>InteractiveCleanupMsg | Event message<br>from Robot<br>to Avatar |
+| 2 | /interactive_clanup/<br>message/to_moderator | ROS->      | interactive_cleanup/<br>InteractiveCleanupMsg | Event message<br>from Avatar<br>to Robot |
 
 **Note:** SIGVerse->: SIGVerse to User's ROS Node, ROS->: User's ROS Node to SIGVerse
 
