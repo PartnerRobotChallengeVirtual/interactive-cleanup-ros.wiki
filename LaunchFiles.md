@@ -41,8 +41,6 @@ You can change port numbers by modifying the launch file.
 
 ### How to Operate
 
-The operational controls for this program are as follows:
-
 Refer to the console message for the operation.
 
 
