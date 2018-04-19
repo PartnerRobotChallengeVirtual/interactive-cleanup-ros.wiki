@@ -60,7 +60,7 @@ The operational controls for this program are as follows:
 <tr>                           <td> 1 </td><td> Send Message "Object_grasped" </td></tr>
 <tr>                           <td> 2 </td><td> Send Message "Task_finished" </td></tr>
 <tr>                           <td> 6 </td><td> Send Message "Is_this_correct?" </td></tr>
-<tr>                           <td> 6 </td><td> Send Message "Give_up" </td></tr>
+<tr>                           <td> 9 </td><td> Send Message "Give_up" </td></tr>
 </table>
 
 
