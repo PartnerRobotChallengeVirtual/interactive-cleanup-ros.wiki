@@ -56,10 +56,11 @@ The operational controls for this program are as follows:
 <tr>                           <td> c </td><td> Rotate Arm - Horizontal </td></tr>
 <tr>                           <td> d </td><td> Rotate Arm - Downward </td></tr>
 <tr>                           <td> g </td><td> Grasp/Open hand </td></tr>
-<tr><td rowspan=4>Message</td> <td> 0 </td><td> Send Message "I_am_ready" </td></tr>
+<tr><td rowspan=5>Message</td> <td> 0 </td><td> Send Message "I_am_ready" </td></tr>
 <tr>                           <td> 1 </td><td> Send Message "Object_grasped" </td></tr>
 <tr>                           <td> 2 </td><td> Send Message "Task_finished" </td></tr>
-<tr>                           <td> 9 </td><td> Send Message "Is_this_correct?" </td></tr>
+<tr>                           <td> 6 </td><td> Send Message "Is_this_correct?" </td></tr>
+<tr>                           <td> 6 </td><td> Send Message "Give_up" </td></tr>
 </table>
 
 
