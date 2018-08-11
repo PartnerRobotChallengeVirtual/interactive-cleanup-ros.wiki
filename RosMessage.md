@@ -30,12 +30,13 @@ For details of event messages please see the following table.
 | 3 | Send Pick_it_up! | Avatar ⇒ | Pick_it_up! | (blank) | 
 | 4 | Send Clean_up! | Avatar ⇒ | Clean_up! | (blank) | 
 | 5 | Send Is_this_correct? | Robot ⇒ | Is_this_correct? | (blank) | 
-| 6 | Send Yes or No | Avatar ⇒ | Yes / No | (blank) | 
-| 7 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
-| 8 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
-| 9 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
-| 10 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
-| 11 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
+| 6 | Send Point_it_again | Robot ⇒ | Point_it_again | (blank) | 
+| 7 | Send Yes or No | Avatar ⇒ | Yes / No | (blank) | 
+| 8 | Send Object_grasped | Robot ⇒ | Object_grasped | (blank) | 
+| 9 | Failed Object_grasped | Avatar ⇒ | Task_failed | Object_grasped | 
+| 10 | Send Task_finished | Robot ⇒ | Task_finished | (blank) | 
+| 11 | Failed Task_finished | Avatar ⇒ | Task_failed | Task_finished | 
+| 12 | Succeeded the task | Avatar ⇒ | Task_succeeded | (blank) | 
 | 12 | All tasks finished | Avatar ⇒ | Mission_complete | (blank) | 
 | 13 | Send Give_up | Robot ⇒ | Give_up | (blank) | 
 | 14 | Give up | Avatar ⇒ | Task_failed  | Give_up | 
